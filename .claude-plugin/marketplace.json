@@ -1,0 +1,8 @@
+{
+  "name": "4kd",
+  "metadata": { "description": "Build interactive prototypes with 4kd and your AI assistant." },
+  "owner": { "name": "4kd" },
+  "plugins": [
+    { "name": "4kd", "source": "./4kd", "description": "Build a working improvement to the web app you use." }
+  ]
+}

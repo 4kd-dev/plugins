@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "4kd": {
+      "type": "http",
+      "url": "https://app.4kd.dev/mcp"
+    }
+  }
+}

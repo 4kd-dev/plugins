@@ -1,0 +1,12 @@
+{
+  "name": "4kd",
+  "interface": { "displayName": "4kd" },
+  "plugins": [
+    {
+      "name": "4kd",
+      "source": { "source": "local", "path": "./4kd" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Design"
+    }
+  ]
+}

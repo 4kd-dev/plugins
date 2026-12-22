@@ -1,0 +1,16 @@
+{
+  "name": "4kd",
+  "version": "1.0.0",
+  "description": "Turn a change to an existing web app into a working, shareable prototype.",
+  "author": { "name": "4kd" },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "4kd",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "brandColor": "#ff4000",
+    "shortDescription": "Try changes to the apps you use",
+    "defaultPrompt": ["Recreate this screen in 4kd with synthetic data and show me a working change."]
+  }
+}
