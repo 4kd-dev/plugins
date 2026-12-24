@@ -1,6 +1,6 @@
 {
   "name": "4kd",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "icon": "./assets/icon.png",
   "description": "Try changes to real web workflows using interactive prototypes and synthetic data.",
   "author": { "name": "4kd" }
